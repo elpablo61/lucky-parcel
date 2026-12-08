@@ -1,0 +1,6 @@
+# Never commit key material (deploy-key mnemonic/passphrase live in ~/,
+# outside this repo — this is a belt-and-braces guard).
+*mnemonic*
+*passphrase*
+*.key
+.gnokey/

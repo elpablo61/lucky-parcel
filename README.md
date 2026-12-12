@@ -14,8 +14,10 @@ Built for the **Gnome Tavern Hackathon** (DoraHacks, closes 18 Dec 2026).
 - **Testnet:** Onyx (`onyx-1`)
 - **Realm:** `gno.land/r/g13rw568d8ln3a52x70r8syk4yxk4ue9k7rgkes3/luckparcel`
 - **View it:** https://onyx.testnets.gno.land/r/g13rw568d8ln3a52x70r8syk4yxk4ue9k7rgkes3/luckparcel
-- **Status:** code complete, tests green (11/11). Deployment waits on faucet
-  funding for the deploy key (the Onyx faucet needs an hCaptcha, see below).
+- **Status:** LIVE on Onyx (re-verified 12 Dec 2026: 1 parcel, 1 gift, 3 grabs,
+  7.309311 GNOT gifted), tests green (11/11 at build). Submitted to the Gnome
+  Tavern hackathon on DoraHacks as BUIDL 54252 (Under Review); 56-second
+  captioned demo video in `demo-video.mp4`.
 
 ## How it works
 
@@ -89,13 +91,13 @@ not pretend otherwise. Testnet gifts, small stakes.
 # 1. Create a lucky parcel: 10 GNOT, 5 shares, expires in 1 day
 gnokey maketx call -pkgpath gno.land/r/g13rw568d8ln3a52x70r8syk4yxk4ue9k7rgkes3/luckparcel \
   -func CreateParcel -args "tavern night" -args 5 -args 1 -args <expiryUnix> \
-  -send 10000000ugnot -gas-fee 1000000ugnot -gas-wanted 2000000 \
+  -send 10000000ugnot -gas-fee 1000000ugnot -gas-wanted 8000000 \
   -chainid onyx-1 -remote https://rpc.onyx.testnets.gno.land:443 \
   -broadcast <your-key>
 
 # 2. Grab a share (anyone, once per parcel)
 gnokey maketx call -pkgpath gno.land/r/g13rw568d8ln3a52x70r8syk4yxk4ue9k7rgkes3/luckparcel \
-  -func Grab -args 1 -gas-fee 1000000ugnot -gas-wanted 2000000 \
+  -func Grab -args 1 -gas-fee 1000000ugnot -gas-wanted 8000000 \
   -chainid onyx-1 -remote https://rpc.onyx.testnets.gno.land:443 \
   -broadcast <your-key>
 

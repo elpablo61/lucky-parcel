@@ -1,7 +1,7 @@
 # Lucky Parcel — DoraHacks submission fields (Gnome Tavern)
 
-**Status: DRAFT — do not submit yet. Deploy must go live first (blocked on
-faucet funding for the deploy key; see below).**
+**Status: SUBMITTED 12 Dec 2026 — DoraHacks BUIDL 54252, Under Review.
+Realm LIVE on Onyx (re-verified 12 Dec 2026: 1 parcel, 1 gift, 3 grabs).**
 
 ## Fields
 
@@ -12,8 +12,9 @@ faucet funding for the deploy key; see below).**
 - **Repo:** https://github.com/elpablo61/lucky-parcel (public, MIT)
 - **Live realm (Onyx testnet):** `gno.land/r/g13rw568d8ln3a52x70r8syk4yxk4ue9k7rgkes3/luckparcel`
   — view at https://onyx.testnets.gno.land/r/g13rw568d8ln3a52x70r8syk4yxk4ue9k7rgkes3/luckparcel
-  *(PENDING — deploy blocked on faucet funding; see below)*
-- **Demo video:** script in `DEMO.md`; record after deploy.
+  *(LIVE — verified 11 Dec 2026; deployer balance 63,895900 ugnot)*
+- **Demo video:** `demo-video.mp4` in repo (56s, captioned, built from live
+  realm stats/tx); script in `DEMO.md`.
 - **Short description:**
   Lucky Parcel is a Gno.land realm for social gifting. Anyone locks GNOT in a
   parcel and friends grab a share — equal split, or a lucky draw where each
@@ -30,10 +31,10 @@ faucet funding for the deploy key; see below).**
       realms; red-packet gifting is free (see DESIGN.md)
 - [x] `gno test` green: 11/11 (splits, gifts, cancel/reclaim, validation, render)
 - [x] README + demo script + design doc
-- [ ] Deploy key funded (faucet claim for `g13rw568d8ln3a52x70r8syk4yxk4ue9k7rgkes3`)
-- [ ] Realm deployed to Onyx + live link verified
-- [ ] Demo video recorded (script in DEMO.md)
-- [ ] Submit by 18 Dec 2026 08:00 WIB
+- [x] Deploy key funded (balance 63,895900 ugnot, verified 11 Dec 2026)
+- [x] Realm deployed to Onyx + live link verified (11 Dec 2026)
+- [x] Demo video recorded (`demo-video.mp4`, 56s captioned)
+- [x] Submitted 12 Dec 2026 — BUIDL 54252 Under Review (deadline 18 Dec 08:00 WIB)
 
 ## Blocker: faucet needs a browser (hCaptcha)
 
@@ -70,7 +71,7 @@ PASS=$(cat ~/.gnokey-luckparcel-passphrase)
 printf '%s\n' "$PASS" | gnokey maketx addpkg \
   -pkgpath gno.land/r/g13rw568d8ln3a52x70r8syk4yxk4ue9k7rgkes3/luckparcel \
   -pkgdir ~/workspace/hackathons/gnome-tavern/realm \
-  -gas-fee 1000000ugnot -gas-wanted 2000000 \
+  -gas-fee 1000000ugnot -gas-wanted 8000000 \
   -chainid onyx-1 -remote 127.0.0.1:26657 \
   --insecure-password-stdin -broadcast luckparcel
 ```
